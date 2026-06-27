@@ -58,7 +58,7 @@ const aboutPage = () => {
         {/*  */}
 
         {/*  */}
-        <h1 className="text-3xl  font-bold my-2">Skills </h1>
+        <h1 className="text-3xl px-4 font-bold my-2">Skills </h1>
         <div className="grid grid-cols-4 md:grid-cols-9  gap-2 md:gap-4">
           {skills.map((skill, index) => (
             <div

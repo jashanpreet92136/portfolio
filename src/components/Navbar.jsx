@@ -76,10 +76,10 @@ const Navbar = () => {
         ))}
       </div>
       {/* logpo */}
-      <div className="w-1/3 text-center  ">Jashan</div>
+      <div className="w-1/3 hidden md:inline md:text-center  ">Jashan</div>
 
       {/* social links */}
-      <div className="w-1/3 md:flex hidden items-center justify-center gap-4">
+      <div className="w-1/3 md:flex flex items-center justify-center gap-4">
         <Link href="https://github.com/jashanpreet92136">
           <Image
             src="/github.png"
